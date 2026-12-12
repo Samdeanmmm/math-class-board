@@ -126,7 +126,7 @@ function point(e){const r=canvas.getBoundingClientRect();return{x:(e.clientX-r.l
 canvas.addEventListener('pointerdown',e=>{
  if(!canDraw)return;e.preventDefault();canvas.setPointerCapture(e.pointerId);
  active={color:mode==='eraser'?'#ffffff':color,size:mode==='eraser'?size*5:size,points:[point(e)]};
- strokes.push(active);draw();persist();
+ strokes.push(active);draw();
 });
 canvas.addEventListener('pointermove',e=>{
  if(!active)return;
