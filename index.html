@@ -130,9 +130,9 @@ canvas.addEventListener('pointerdown',e=>{
 });
 canvas.addEventListener('pointermove',e=>{
  if(!active)return;
- e.preventDefault();
- active.points.push(point(e));
- draw();
+e.preventDefault();
+active.points.push(point(e));
+draw();
 });
 function end(){if(active){active=null;persist()}}
 canvas.addEventListener('pointerup',end);canvas.addEventListener('pointercancel',end);
